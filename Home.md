@@ -18,6 +18,8 @@ SDL Moto Partes es la opción líder para amantes de las motocicletas en busca d
 * Simón Gómez
 * Daniel Gonzales
 * Leonardo Rojas
+***
+* [Entregable](https://github.com/sgomeza13/TiendaDeMotos/wiki/Entregable)
 
 
 
