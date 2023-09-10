@@ -12,6 +12,8 @@ SDL Moto Partes es la opción líder para amantes de las motocicletas en busca d
 *   > Comodidad en Línea
 *   > Amplia variedad
 
+***
+
 ### Equipo de trabajo
 * Simón Gómez
 * Daniel Gonzales
