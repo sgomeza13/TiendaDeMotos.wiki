@@ -15,6 +15,8 @@ El proyecto que estamos a punto de emprender consiste en desarrollar una platafo
 
 **Administradores:** Estos son los encargados de gestionar el catálogo de productos, agregar, editar y eliminar productos, así como supervisar las calificaciones y comentarios de los usuarios. También podrán gestionar pedidos y usuarios registrados.
 
+**Cliente**: El usuario final previamente registrado y logeado en la aplicación este mismo tendrá un proceso de compra diferente.
+
 ## El beneficio de esta propuesta radica en varios aspectos clave:
 
 **Conveniencia para los Usuarios:** Los clientes podrán acceder a una amplia variedad de piezas de motocicleta y accesorios desde la comodidad de sus hogares. La plataforma facilitará la búsqueda y selección de productos.
