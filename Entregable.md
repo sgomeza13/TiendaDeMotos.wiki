@@ -3,9 +3,9 @@
 ![image](https://github.com/sgomeza13/TiendaDeMotos/assets/93004635/520fe2ee-5933-4371-b4d7-e9a05d404639)
 ***
 
-### Modelo verbal definitivo
+###  Modelo verbal definitivo
 
-
+***
 
 ## Descripción
 El proyecto que estamos a punto de emprender consiste en desarrollar una plataforma web para SDL Moto Partes, una empresa ubicada en Medellín que se especializa en la venta de piezas de motocicleta y accesorios de alta calidad. El alcance del proyecto abarca la creación de una plataforma de comercio electrónico en Django, con dos secciones principales: una para usuarios finales y otra para administradores.
