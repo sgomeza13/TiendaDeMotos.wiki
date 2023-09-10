@@ -1,4 +1,5 @@
 ### Logo
+***
 ![image](https://github.com/sgomeza13/TiendaDeMotos/assets/93004635/520fe2ee-5933-4371-b4d7-e9a05d404639)
 
 ### Modelo verbal definitivo
