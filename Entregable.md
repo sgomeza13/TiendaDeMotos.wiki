@@ -30,7 +30,7 @@ El proyecto que estamos a punto de emprender consiste en desarrollar una platafo
 **Crecimiento del Negocio:** Al tener presencia en línea, SDL Moto Partes podrá llegar a un público más amplio y potenciar su crecimiento en el mercado de piezas de motocicleta.
 
 ***
- ## Diagrama de arquitectura MVT
+## Diagrama de arquitectura MVT
 ***
 ![SDLMTV drawio](https://github.com/sgomeza13/TiendaDeMotos/assets/93004635/c489d516-e6c7-4d4a-bb4b-90c0d42455ce)
 ***
