@@ -13,11 +13,11 @@ El proyecto que estamos a punto de emprender consiste en desarrollar una platafo
 
 ## 2.2 Actores involucrados 
 
-**Usuarios Finales:** Son los clientes que visitarán la plataforma para buscar, seleccionar y comprar piezas de motocicleta y accesorios. Tendrán la capacidad de navegar por el catálogo, agregar productos al carrito de compras, realizar compras con pasarela de pago y calificar productos.
+**Anonymous User:** Son los clientes que visitarán la plataforma para buscar, seleccionar y comprar piezas de motocicleta y accesorios. Tendrán la capacidad de navegar por el catálogo, agregar productos al carrito de compras, realizar compras con pasarela de pago.
 
-**Administradores:** Estos son los encargados de gestionar el catálogo de productos, agregar, editar y eliminar productos, así como supervisar las calificaciones y comentarios de los usuarios. También podrán gestionar pedidos y usuarios registrados.
+**Admins:** Estos son los encargados de gestionar el catálogo de productos, agregar, editar y eliminar productos, así como supervisar las calificaciones y comentarios de los usuarios. También podrán gestionar pedidos y usuarios registrados.
 
-**Cliente**: El usuario final previamente registrado y logeado en la aplicación este mismo tendrá un proceso de compra diferente.
+**Customer User**: El usuario final previamente registrado y logeado en la aplicación este mismo tendrá un proceso de compra diferente, podrá otorgar calificaciones a los productos previamente comprados 
 
 ## 2.3 Beneficios de la propuesta:
 
