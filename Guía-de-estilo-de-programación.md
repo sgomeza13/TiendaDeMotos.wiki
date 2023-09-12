@@ -20,9 +20,7 @@
 * _Evita importar múltiples clases o funciones desde un mismo módulo en una sola línea._
 
 ## 5. Manejo de Excepciones
-* _Cuando manejes excepciones, proporciona comentarios significativos o incluso considera el uso de excepciones personalizadas si es apropiado para tu aplicación._
-
-* _Evita imprimir mensajes de depuración directamente en el código final; en su lugar, utiliza el registro de Django (django.log) para mensajes de registro y depuración._
+* _Cuando manejes excepciones, proporciona comentarios significativos o incluso considera el uso de excepciones personalizadas si es apropiado._
 
 ## 6. Vistas y URL
 * _Utiliza nombres descriptivos para las vistas y las rutas URL._
