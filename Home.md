@@ -20,7 +20,7 @@ SDL Moto Partes es la opción líder para amantes de las motocicletas en busca d
 * Leonardo Rojas
 ***
 * [Entregable](https://github.com/sgomeza13/TiendaDeMotos/wiki/Entregable)
-*[Guía de Programación](https://github.com/sgomeza13/TiendaDeMotos/wiki/Gu%C3%ADa-de-estilo-de-programaci%C3%B3n)
+* [Guía de Programación](https://github.com/sgomeza13/TiendaDeMotos/wiki/Gu%C3%ADa-de-estilo-de-programaci%C3%B3n)
 
 
 
