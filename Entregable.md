@@ -39,7 +39,8 @@ El proyecto que estamos a punto de emprender consiste en desarrollar una platafo
 ***
 ![SDLMTV drawio](https://github.com/sgomeza13/TiendaDeMotos/assets/93004635/c489d516-e6c7-4d4a-bb4b-90c0d42455ce)
 ***
-![image](https://github.com/sgomeza13/TiendaDeMotos/assets/93004635/1511c75f-a666-4ca6-b792-f58f2a94d502)
+![image](https://github.com/sgomeza13/TiendaDeMotos/assets/93004635/655f69bc-075a-4951-bc5e-f1edea0d4a41)
+
 
 
 
