@@ -32,7 +32,7 @@ El proyecto que estamos a punto de emprender consiste en desarrollar una platafo
 ***
 # 3. Diagrama de Clases
 
-![SDL_DDC drawio](https://github.com/sgomeza13/TiendaDeMotos/assets/93004635/eee1da43-a1d7-40e1-b044-9fff8dbdb94e)
+![SDL_DDC drawio (1)](https://github.com/sgomeza13/TiendaDeMotos/assets/93004635/0e774928-4bc3-41b6-bdc2-7a8d212f10cd)
 
 ***
 # 4.Diagrama de arquitectura MVT
